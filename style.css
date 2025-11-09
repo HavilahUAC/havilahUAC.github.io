@@ -1,0 +1,14 @@
+button {
+  background-color: #add8e6; /* Light blue background */
+  color: #000; /* Black text */
+  border: none; /* Remove default border */
+  border-radius: 8px; /* Rounded corners */
+  padding: 10px 20px; /* Space inside the button */
+  font-size: 16px; /* Adjust text size */
+  cursor: pointer; /* Change cursor to pointer on hover */
+  transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+button:hover {
+  background-color: #87cefa; /* Slightly darker blue on hover */
+}
